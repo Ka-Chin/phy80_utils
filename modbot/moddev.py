@@ -44,8 +44,8 @@ def build_simdata(item: DATA_ITEM):
     )
 
 
-def trace_packet(is_recv: bool, data: bytes) -> bytes:
-    direction = "RX" if is_recv else "TX"
+def trace_packet(is_tx: bool, data: bytes) -> bytes:
+    direction = "TX" if is_tx else "RX"
     print(f"[PACKET {direction}] {data.hex(' ')}")
     return data
 
