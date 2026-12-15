@@ -17,3 +17,4 @@ stopped_by_user
 site/
 .python-version
 typings/
+config.yaml

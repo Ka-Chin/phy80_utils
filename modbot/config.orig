@@ -1,0 +1,1220 @@
+ip_base: "10.1.3"
+port: 5020
+
+devs:
+  - registers: # Station 1
+      - address: 40013 # 警報点１
+        type: FLOAT32
+        value: 100.123
+      - address: 40015 # 警報点2
+        type: FLOAT32
+        value: 200.456
+      - address: 40017 # 警報ステータス、故障ステータス
+        type: UINT16
+        value: [0, 0]
+      - address: 40019 # フルスケール
+        type: FLOAT32
+        value: 1.123
+      - address: 40023 # ステータス、濃度値
+        type: UINT16
+        value: [0, 16]
+      - address: 40027 # Date
+        type: UINT16
+        value: [0x260C, 0x0102, 0x0304]
+      - address: 40039 # 機器情報
+        type: UINT16
+        value: 1
+      - address: 40040
+        type: UINT16
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      - address: 40062 # 最終調整日時
+        type: "STRING"
+        value: "20261201020304"
+        length: 14
+      - address: 40069 # シリアル番号
+        type: "STRING"
+        value: "1234"
+        length: 20
+      - address: 40079 # ガス名
+        type: "STRING"
+        value: "CO1"
+        length: 10
+      - address: 40084 # TAG番号
+        type: "STRING"
+        value: "CO1"
+        length: 20
+      - address: 40094 # 装置名称
+        type: "STRING"
+        value: "CO1 SENSOR"
+        length: 20
+      - address: 40104 # 測定場所
+        type: "STRING"
+        value: "Garage"
+        length: 20
+      - address: 40114 # 顧客コード
+        type: "STRING"
+        value: "CLI 123"
+        length: 10
+      - address: 40119 # センサシリアル番号
+        type: "STRING"
+        value: "3456"
+        length: 20
+      - address: 40129 # センサ型式
+        type: "STRING"
+        value: "GD81"
+        length: 10
+      - address: 40134 # ユニット種別
+        type: "UINT16"
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,]
+      - address: 40135 # エラーフラグ
+        type: "UINT16"
+        value: [0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11]
+      - address: 40145 # MAC Addr
+        type: "UINT16"
+        value: [0, 0, 0]
+      - address: 40148 # IP Addr
+        type: "UINT16"
+        value: [0, 0]
+      - address: 40150 # Subnet mask
+        type: "UINT16"
+        value: [0, 0]
+  - registers: # Station 2
+      - address: 40013 # 警報点１
+        type: FLOAT32
+        value: 100.123
+      - address: 40015 # 警報点2
+        type: FLOAT32
+        value: 200.456
+      - address: 40017 # 警報ステータス、故障ステータス
+        type: UINT16
+        value: [0, 0]
+      - address: 40019 # フルスケール
+        type: FLOAT32
+        value: 1.123
+      - address: 40023 # ステータス、濃度値
+        type: UINT16
+        value: [0, 16]
+      - address: 40027 # Date
+        type: UINT16
+        value: [0x260C, 0x0102, 0x0304]
+      - address: 40039 # 機器情報
+        type: UINT16
+        value: 1
+      - address: 40040
+        type: UINT16
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      - address: 40062 # 最終調整日時
+        type: "STRING"
+        value: "20261201020304"
+        length: 14
+      - address: 40069 # シリアル番号
+        type: "STRING"
+        value: "1234"
+        length: 20
+      - address: 40079 # ガス名
+        type: "STRING"
+        value: "CO2"
+        length: 10
+      - address: 40084 # TAG番号
+        type: "STRING"
+        value: "CO2"
+        length: 20
+      - address: 40094 # 装置名称
+        type: "STRING"
+        value: "CO2 SENSOR"
+        length: 20
+      - address: 40104 # 測定場所
+        type: "STRING"
+        value: "Garage"
+        length: 20
+      - address: 40114 # 顧客コード
+        type: "STRING"
+        value: "CLI 124"
+        length: 10
+      - address: 40119 # センサシリアル番号
+        type: "STRING"
+        value: "3456"
+        length: 20
+      - address: 40129 # センサ型式
+        type: "STRING"
+        value: "GD81"
+        length: 10
+      - address: 40134 # ユニット種別
+        type: "UINT16"
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,]
+      - address: 40135 # エラーフラグ
+        type: "UINT16"
+        value: [0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11]
+      - address: 40145 # MAC Addr
+        type: "UINT16"
+        value: [0, 0, 0]
+      - address: 40148 # IP Addr
+        type: "UINT16"
+        value: [0, 0]
+      - address: 40150 # Subnet mask
+        type: "UINT16"
+        value: [0, 0]
+  - registers: # Station 3
+      - address: 40013 # 警報点１
+        type: FLOAT32
+        value: 100.123
+      - address: 40015 # 警報点2
+        type: FLOAT32
+        value: 200.456
+      - address: 40017 # 警報ステータス、故障ステータス
+        type: UINT16
+        value: [0, 0]
+      - address: 40019 # フルスケール
+        type: FLOAT32
+        value: 1.123
+      - address: 40023 # ステータス、濃度値
+        type: UINT16
+        value: [0, 16]
+      - address: 40027 # Date
+        type: UINT16
+        value: [0x260C, 0x0102, 0x0304]
+      - address: 40039 # 機器情報
+        type: UINT16
+        value: 1
+      - address: 40040
+        type: UINT16
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      - address: 40062 # 最終調整日時
+        type: "STRING"
+        value: "20261201020304"
+        length: 14
+      - address: 40069 # シリアル番号
+        type: "STRING"
+        value: "1234"
+        length: 20
+      - address: 40079 # ガス名
+        type: "STRING"
+        value: "CO3"
+        length: 10
+      - address: 40084 # TAG番号
+        type: "STRING"
+        value: "CO3"
+        length: 20
+      - address: 40094 # 装置名称
+        type: "STRING"
+        value: "CO3 SENSOR"
+        length: 20
+      - address: 40104 # 測定場所
+        type: "STRING"
+        value: "Garage"
+        length: 20
+      - address: 40114 # 顧客コード
+        type: "STRING"
+        value: "CLI 124"
+        length: 10
+      - address: 40119 # センサシリアル番号
+        type: "STRING"
+        value: "3456"
+        length: 20
+      - address: 40129 # センサ型式
+        type: "STRING"
+        value: "GD81"
+        length: 10
+      - address: 40134 # ユニット種別
+        type: "UINT16"
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,]
+      - address: 40135 # エラーフラグ
+        type: "UINT16"
+        value: [0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11]
+      - address: 40145 # MAC Addr
+        type: "UINT16"
+        value: [0, 0, 0]
+      - address: 40148 # IP Addr
+        type: "UINT16"
+        value: [0, 0]
+      - address: 40150 # Subnet mask
+        type: "UINT16"
+        value: [0, 0]
+  - registers: # Station 4
+      - address: 40013 # 警報点１
+        type: FLOAT32
+        value: 100.123
+      - address: 40015 # 警報点2
+        type: FLOAT32
+        value: 200.456
+      - address: 40017 # 警報ステータス、故障ステータス
+        type: UINT16
+        value: [0, 0]
+      - address: 40019 # フルスケール
+        type: FLOAT32
+        value: 1.123
+      - address: 40023 # ステータス、濃度値
+        type: UINT16
+        value: [0, 16]
+      - address: 40027 # Date
+        type: UINT16
+        value: [0x260C, 0x0102, 0x0304]
+      - address: 40039 # 機器情報
+        type: UINT16
+        value: 1
+      - address: 40040
+        type: UINT16
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      - address: 40062 # 最終調整日時
+        type: "STRING"
+        value: "20261201020304"
+        length: 14
+      - address: 40069 # シリアル番号
+        type: "STRING"
+        value: "1234"
+        length: 20
+      - address: 40079 # ガス名
+        type: "STRING"
+        value: "CO4"
+        length: 10
+      - address: 40084 # TAG番号
+        type: "STRING"
+        value: "CO4"
+        length: 20
+      - address: 40094 # 装置名称
+        type: "STRING"
+        value: "CO4 SENSOR"
+        length: 20
+      - address: 40104 # 測定場所
+        type: "STRING"
+        value: "Garage"
+        length: 20
+      - address: 40114 # 顧客コード
+        type: "STRING"
+        value: "CLI 124"
+        length: 10
+      - address: 40119 # センサシリアル番号
+        type: "STRING"
+        value: "3456"
+        length: 20
+      - address: 40129 # センサ型式
+        type: "STRING"
+        value: "GD81"
+        length: 10
+      - address: 40134 # ユニット種別
+        type: "UINT16"
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,]
+      - address: 40135 # エラーフラグ
+        type: "UINT16"
+        value: [0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11]
+      - address: 40145 # MAC Addr
+        type: "UINT16"
+        value: [0, 0, 0]
+      - address: 40148 # IP Addr
+        type: "UINT16"
+        value: [0, 0]
+      - address: 40150 # Subnet mask
+        type: "UINT16"
+        value: [0, 0]
+  - registers: # Station 5
+      - address: 40013 # 警報点１
+        type: FLOAT32
+        value: 100.123
+      - address: 40015 # 警報点2
+        type: FLOAT32
+        value: 200.456
+      - address: 40017 # 警報ステータス、故障ステータス
+        type: UINT16
+        value: [0, 0]
+      - address: 40019 # フルスケール
+        type: FLOAT32
+        value: 1.123
+      - address: 40023 # ステータス、濃度値
+        type: UINT16
+        value: [0, 16]
+      - address: 40027 # Date
+        type: UINT16
+        value: [0x260C, 0x0102, 0x0304]
+      - address: 40039 # 機器情報
+        type: UINT16
+        value: 1
+      - address: 40040
+        type: UINT16
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      - address: 40062 # 最終調整日時
+        type: "STRING"
+        value: "20261201020304"
+        length: 14
+      - address: 40069 # シリアル番号
+        type: "STRING"
+        value: "1234"
+        length: 20
+      - address: 40079 # ガス名
+        type: "STRING"
+        value: "CO5"
+        length: 10
+      - address: 40084 # TAG番号
+        type: "STRING"
+        value: "CO5"
+        length: 20
+      - address: 40094 # 装置名称
+        type: "STRING"
+        value: "CO5 SENSOR"
+        length: 20
+      - address: 40104 # 測定場所
+        type: "STRING"
+        value: "Garage"
+        length: 20
+      - address: 40114 # 顧客コード
+        type: "STRING"
+        value: "CLI 124"
+        length: 10
+      - address: 40119 # センサシリアル番号
+        type: "STRING"
+        value: "3456"
+        length: 20
+      - address: 40129 # センサ型式
+        type: "STRING"
+        value: "GD81"
+        length: 10
+      - address: 40134 # ユニット種別
+        type: "UINT16"
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,]
+      - address: 40135 # エラーフラグ
+        type: "UINT16"
+        value: [0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11]
+      - address: 40145 # MAC Addr
+        type: "UINT16"
+        value: [0, 0, 0]
+      - address: 40148 # IP Addr
+        type: "UINT16"
+        value: [0, 0]
+      - address: 40150 # Subnet mask
+        type: "UINT16"
+        value: [0, 0]
+  - registers: # Station 6
+      - address: 40013 # 警報点１
+        type: FLOAT32
+        value: 100.123
+      - address: 40015 # 警報点2
+        type: FLOAT32
+        value: 200.456
+      - address: 40017 # 警報ステータス、故障ステータス
+        type: UINT16
+        value: [0, 0]
+      - address: 40019 # フルスケール
+        type: FLOAT32
+        value: 1.123
+      - address: 40023 # ステータス、濃度値
+        type: UINT16
+        value: [0, 16]
+      - address: 40027 # Date
+        type: UINT16
+        value: [0x260C, 0x0102, 0x0304]
+      - address: 40039 # 機器情報
+        type: UINT16
+        value: 1
+      - address: 40040
+        type: UINT16
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      - address: 40062 # 最終調整日時
+        type: "STRING"
+        value: "20261201020304"
+        length: 14
+      - address: 40069 # シリアル番号
+        type: "STRING"
+        value: "1234"
+        length: 20
+      - address: 40079 # ガス名
+        type: "STRING"
+        value: "CO6"
+        length: 10
+      - address: 40084 # TAG番号
+        type: "STRING"
+        value: "CO6"
+        length: 20
+      - address: 40094 # 装置名称
+        type: "STRING"
+        value: "CO6 SENSOR"
+        length: 20
+      - address: 40104 # 測定場所
+        type: "STRING"
+        value: "Garage"
+        length: 20
+      - address: 40114 # 顧客コード
+        type: "STRING"
+        value: "CLI 124"
+        length: 10
+      - address: 40119 # センサシリアル番号
+        type: "STRING"
+        value: "3456"
+        length: 20
+      - address: 40129 # センサ型式
+        type: "STRING"
+        value: "GD81"
+        length: 10
+      - address: 40134 # ユニット種別
+        type: "UINT16"
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,]
+      - address: 40135 # エラーフラグ
+        type: "UINT16"
+        value: [0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11]
+      - address: 40145 # MAC Addr
+        type: "UINT16"
+        value: [0, 0, 0]
+      - address: 40148 # IP Addr
+        type: "UINT16"
+        value: [0, 0]
+      - address: 40150 # Subnet mask
+        type: "UINT16"
+        value: [0, 0]
+  - registers: # Station 7
+      - address: 40013 # 警報点１
+        type: FLOAT32
+        value: 100.123
+      - address: 40015 # 警報点2
+        type: FLOAT32
+        value: 200.456
+      - address: 40017 # 警報ステータス、故障ステータス
+        type: UINT16
+        value: [0, 0]
+      - address: 40019 # フルスケール
+        type: FLOAT32
+        value: 1.123
+      - address: 40023 # ステータス、濃度値
+        type: UINT16
+        value: [0, 16]
+      - address: 40027 # Date
+        type: UINT16
+        value: [0x260C, 0x0102, 0x0304]
+      - address: 40039 # 機器情報
+        type: UINT16
+        value: 1
+      - address: 40040
+        type: UINT16
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      - address: 40062 # 最終調整日時
+        type: "STRING"
+        value: "20261201020304"
+        length: 14
+      - address: 40069 # シリアル番号
+        type: "STRING"
+        value: "1234"
+        length: 20
+      - address: 40079 # ガス名
+        type: "STRING"
+        value: "CO7"
+        length: 10
+      - address: 40084 # TAG番号
+        type: "STRING"
+        value: "CO7"
+        length: 20
+      - address: 40094 # 装置名称
+        type: "STRING"
+        value: "CO7 SENSOR"
+        length: 20
+      - address: 40104 # 測定場所
+        type: "STRING"
+        value: "Garage"
+        length: 20
+      - address: 40114 # 顧客コード
+        type: "STRING"
+        value: "CLI 124"
+        length: 10
+      - address: 40119 # センサシリアル番号
+        type: "STRING"
+        value: "3456"
+        length: 20
+      - address: 40129 # センサ型式
+        type: "STRING"
+        value: "GD81"
+        length: 10
+      - address: 40134 # ユニット種別
+        type: "UINT16"
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,]
+      - address: 40135 # エラーフラグ
+        type: "UINT16"
+        value: [0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11]
+      - address: 40145 # MAC Addr
+        type: "UINT16"
+        value: [0, 0, 0]
+      - address: 40148 # IP Addr
+        type: "UINT16"
+        value: [0, 0]
+      - address: 40150 # Subnet mask
+        type: "UINT16"
+        value: [0, 0]
+  - registers: # Station 8
+      - address: 40013 # 警報点１
+        type: FLOAT32
+        value: 100.123
+      - address: 40015 # 警報点2
+        type: FLOAT32
+        value: 200.456
+      - address: 40017 # 警報ステータス、故障ステータス
+        type: UINT16
+        value: [0, 0]
+      - address: 40019 # フルスケール
+        type: FLOAT32
+        value: 1.123
+      - address: 40023 # ステータス、濃度値
+        type: UINT16
+        value: [0, 16]
+      - address: 40027 # Date
+        type: UINT16
+        value: [0x260C, 0x0102, 0x0304]
+      - address: 40039 # 機器情報
+        type: UINT16
+        value: 1
+      - address: 40040
+        type: UINT16
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      - address: 40062 # 最終調整日時
+        type: "STRING"
+        value: "20261201020304"
+        length: 14
+      - address: 40069 # シリアル番号
+        type: "STRING"
+        value: "1234"
+        length: 20
+      - address: 40079 # ガス名
+        type: "STRING"
+        value: "CO8"
+        length: 10
+      - address: 40084 # TAG番号
+        type: "STRING"
+        value: "CO8"
+        length: 20
+      - address: 40094 # 装置名称
+        type: "STRING"
+        value: "CO8 SENSOR"
+        length: 20
+      - address: 40104 # 測定場所
+        type: "STRING"
+        value: "Garage"
+        length: 20
+      - address: 40114 # 顧客コード
+        type: "STRING"
+        value: "CLI 124"
+        length: 10
+      - address: 40119 # センサシリアル番号
+        type: "STRING"
+        value: "3456"
+        length: 20
+      - address: 40129 # センサ型式
+        type: "STRING"
+        value: "GD81"
+        length: 10
+      - address: 40134 # ユニット種別
+        type: "UINT16"
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,]
+      - address: 40135 # エラーフラグ
+        type: "UINT16"
+        value: [0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11]
+      - address: 40145 # MAC Addr
+        type: "UINT16"
+        value: [0, 0, 0]
+      - address: 40148 # IP Addr
+        type: "UINT16"
+        value: [0, 0]
+      - address: 40150 # Subnet mask
+        type: "UINT16"
+        value: [0, 0]
+  - registers: # Station 9
+      - address: 40013 # 警報点１
+        type: FLOAT32
+        value: 100.123
+      - address: 40015 # 警報点2
+        type: FLOAT32
+        value: 200.456
+      - address: 40017 # 警報ステータス、故障ステータス
+        type: UINT16
+        value: [0, 0]
+      - address: 40019 # フルスケール
+        type: FLOAT32
+        value: 1.123
+      - address: 40023 # ステータス、濃度値
+        type: UINT16
+        value: [0, 16]
+      - address: 40027 # Date
+        type: UINT16
+        value: [0x260C, 0x0102, 0x0304]
+      - address: 40039 # 機器情報
+        type: UINT16
+        value: 1
+      - address: 40040
+        type: UINT16
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      - address: 40062 # 最終調整日時
+        type: "STRING"
+        value: "20261201020304"
+        length: 14
+      - address: 40069 # シリアル番号
+        type: "STRING"
+        value: "1234"
+        length: 20
+      - address: 40079 # ガス名
+        type: "STRING"
+        value: "CO9"
+        length: 10
+      - address: 40084 # TAG番号
+        type: "STRING"
+        value: "CO9"
+        length: 20
+      - address: 40094 # 装置名称
+        type: "STRING"
+        value: "CO9 SENSOR"
+        length: 20
+      - address: 40104 # 測定場所
+        type: "STRING"
+        value: "Garage"
+        length: 20
+      - address: 40114 # 顧客コード
+        type: "STRING"
+        value: "CLI 124"
+        length: 10
+      - address: 40119 # センサシリアル番号
+        type: "STRING"
+        value: "3456"
+        length: 20
+      - address: 40129 # センサ型式
+        type: "STRING"
+        value: "GD81"
+        length: 10
+      - address: 40134 # ユニット種別
+        type: "UINT16"
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,]
+      - address: 40135 # エラーフラグ
+        type: "UINT16"
+        value: [0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11]
+      - address: 40145 # MAC Addr
+        type: "UINT16"
+        value: [0, 0, 0]
+      - address: 40148 # IP Addr
+        type: "UINT16"
+        value: [0, 0]
+      - address: 40150 # Subnet mask
+        type: "UINT16"
+        value: [0, 0]
+  - registers: # Station 10
+      - address: 40013 # 警報点１
+        type: FLOAT32
+        value: 100.123
+      - address: 40015 # 警報点2
+        type: FLOAT32
+        value: 200.456
+      - address: 40017 # 警報ステータス、故障ステータス
+        type: UINT16
+        value: [0, 0]
+      - address: 40019 # フルスケール
+        type: FLOAT32
+        value: 1.123
+      - address: 40023 # ステータス、濃度値
+        type: UINT16
+        value: [0, 16]
+      - address: 40027 # Date
+        type: UINT16
+        value: [0x260C, 0x0102, 0x0304]
+      - address: 40039 # 機器情報
+        type: UINT16
+        value: 1
+      - address: 40040
+        type: UINT16
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      - address: 40062 # 最終調整日時
+        type: "STRING"
+        value: "20261201020304"
+        length: 14
+      - address: 40069 # シリアル番号
+        type: "STRING"
+        value: "1234"
+        length: 20
+      - address: 40079 # ガス名
+        type: "STRING"
+        value: "CO10"
+        length: 10
+      - address: 40084 # TAG番号
+        type: "STRING"
+        value: "CO10"
+        length: 20
+      - address: 40094 # 装置名称
+        type: "STRING"
+        value: "CO10 SENSOR"
+        length: 20
+      - address: 40104 # 測定場所
+        type: "STRING"
+        value: "Garage"
+        length: 20
+      - address: 40114 # 顧客コード
+        type: "STRING"
+        value: "CLI 124"
+        length: 10
+      - address: 40119 # センサシリアル番号
+        type: "STRING"
+        value: "3456"
+        length: 20
+      - address: 40129 # センサ型式
+        type: "STRING"
+        value: "GD81"
+        length: 10
+      - address: 40134 # ユニット種別
+        type: "UINT16"
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,]
+      - address: 40135 # エラーフラグ
+        type: "UINT16"
+        value: [0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11]
+      - address: 40145 # MAC Addr
+        type: "UINT16"
+        value: [0, 0, 0]
+      - address: 40148 # IP Addr
+        type: "UINT16"
+        value: [0, 0]
+      - address: 40150 # Subnet mask
+        type: "UINT16"
+        value: [0, 0]
+  - registers: # Station 11
+      - address: 40013 # 警報点１
+        type: FLOAT32
+        value: 100.123
+      - address: 40015 # 警報点2
+        type: FLOAT32
+        value: 200.456
+      - address: 40017 # 警報ステータス、故障ステータス
+        type: UINT16
+        value: [0, 0]
+      - address: 40019 # フルスケール
+        type: FLOAT32
+        value: 1.123
+      - address: 40023 # ステータス、濃度値
+        type: UINT16
+        value: [0, 16]
+      - address: 40027 # Date
+        type: UINT16
+        value: [0x260C, 0x0102, 0x0304]
+      - address: 40039 # 機器情報
+        type: UINT16
+        value: 1
+      - address: 40040
+        type: UINT16
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      - address: 40062 # 最終調整日時
+        type: "STRING"
+        value: "20261201020304"
+        length: 14
+      - address: 40069 # シリアル番号
+        type: "STRING"
+        value: "1234"
+        length: 20
+      - address: 40079 # ガス名
+        type: "STRING"
+        value: "CO11"
+        length: 10
+      - address: 40084 # TAG番号
+        type: "STRING"
+        value: "CO11"
+        length: 20
+      - address: 40094 # 装置名称
+        type: "STRING"
+        value: "CO11 SENSOR"
+        length: 20
+      - address: 40104 # 測定場所
+        type: "STRING"
+        value: "Garage"
+        length: 20
+      - address: 40114 # 顧客コード
+        type: "STRING"
+        value: "CLI 124"
+        length: 10
+      - address: 40119 # センサシリアル番号
+        type: "STRING"
+        value: "3456"
+        length: 20
+      - address: 40129 # センサ型式
+        type: "STRING"
+        value: "GD81"
+        length: 10
+      - address: 40134 # ユニット種別
+        type: "UINT16"
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,]
+      - address: 40135 # エラーフラグ
+        type: "UINT16"
+        value: [0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11]
+      - address: 40145 # MAC Addr
+        type: "UINT16"
+        value: [0, 0, 0]
+      - address: 40148 # IP Addr
+        type: "UINT16"
+        value: [0, 0]
+      - address: 40150 # Subnet mask
+        type: "UINT16"
+        value: [0, 0]
+  - registers: # Station 12
+      - address: 40013 # 警報点１
+        type: FLOAT32
+        value: 100.123
+      - address: 40015 # 警報点2
+        type: FLOAT32
+        value: 200.456
+      - address: 40017 # 警報ステータス、故障ステータス
+        type: UINT16
+        value: [0, 0]
+      - address: 40019 # フルスケール
+        type: FLOAT32
+        value: 1.123
+      - address: 40023 # ステータス、濃度値
+        type: UINT16
+        value: [0, 16]
+      - address: 40027 # Date
+        type: UINT16
+        value: [0x260C, 0x0102, 0x0304]
+      - address: 40039 # 機器情報
+        type: UINT16
+        value: 1
+      - address: 40040
+        type: UINT16
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      - address: 40062 # 最終調整日時
+        type: "STRING"
+        value: "20261201020304"
+        length: 14
+      - address: 40069 # シリアル番号
+        type: "STRING"
+        value: "1234"
+        length: 20
+      - address: 40079 # ガス名
+        type: "STRING"
+        value: "CO12"
+        length: 10
+      - address: 40084 # TAG番号
+        type: "STRING"
+        value: "CO12"
+        length: 20
+      - address: 40094 # 装置名称
+        type: "STRING"
+        value: "CO12 SENSOR"
+        length: 20
+      - address: 40104 # 測定場所
+        type: "STRING"
+        value: "Garage"
+        length: 20
+      - address: 40114 # 顧客コード
+        type: "STRING"
+        value: "CLI 124"
+        length: 10
+      - address: 40119 # センサシリアル番号
+        type: "STRING"
+        value: "3456"
+        length: 20
+      - address: 40129 # センサ型式
+        type: "STRING"
+        value: "GD81"
+        length: 10
+      - address: 40134 # ユニット種別
+        type: "UINT16"
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,]
+      - address: 40135 # エラーフラグ
+        type: "UINT16"
+        value: [0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11]
+      - address: 40145 # MAC Addr
+        type: "UINT16"
+        value: [0, 0, 0]
+      - address: 40148 # IP Addr
+        type: "UINT16"
+        value: [0, 0]
+      - address: 40150 # Subnet mask
+        type: "UINT16"
+        value: [0, 0]
+  - registers: # Station 13
+      - address: 40013 # 警報点１
+        type: FLOAT32
+        value: 100.123
+      - address: 40015 # 警報点2
+        type: FLOAT32
+        value: 200.456
+      - address: 40017 # 警報ステータス、故障ステータス
+        type: UINT16
+        value: [0, 0]
+      - address: 40019 # フルスケール
+        type: FLOAT32
+        value: 1.123
+      - address: 40023 # ステータス、濃度値
+        type: UINT16
+        value: [0, 16]
+      - address: 40027 # Date
+        type: UINT16
+        value: [0x260C, 0x0102, 0x0304]
+      - address: 40039 # 機器情報
+        type: UINT16
+        value: 1
+      - address: 40040
+        type: UINT16
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      - address: 40062 # 最終調整日時
+        type: "STRING"
+        value: "20261201020304"
+        length: 14
+      - address: 40069 # シリアル番号
+        type: "STRING"
+        value: "1234"
+        length: 20
+      - address: 40079 # ガス名
+        type: "STRING"
+        value: "CO13"
+        length: 10
+      - address: 40084 # TAG番号
+        type: "STRING"
+        value: "CO13"
+        length: 20
+      - address: 40094 # 装置名称
+        type: "STRING"
+        value: "CO13 SENSOR"
+        length: 20
+      - address: 40104 # 測定場所
+        type: "STRING"
+        value: "Garage"
+        length: 20
+      - address: 40114 # 顧客コード
+        type: "STRING"
+        value: "CLI 124"
+        length: 10
+      - address: 40119 # センサシリアル番号
+        type: "STRING"
+        value: "3456"
+        length: 20
+      - address: 40129 # センサ型式
+        type: "STRING"
+        value: "GD81"
+        length: 10
+      - address: 40134 # ユニット種別
+        type: "UINT16"
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,]
+      - address: 40135 # エラーフラグ
+        type: "UINT16"
+        value: [0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11]
+      - address: 40145 # MAC Addr
+        type: "UINT16"
+        value: [0, 0, 0]
+      - address: 40148 # IP Addr
+        type: "UINT16"
+        value: [0, 0]
+      - address: 40150 # Subnet mask
+        type: "UINT16"
+        value: [0, 0]
+  - registers: # Station 14
+      - address: 40013 # 警報点１
+        type: FLOAT32
+        value: 100.123
+      - address: 40015 # 警報点2
+        type: FLOAT32
+        value: 200.456
+      - address: 40017 # 警報ステータス、故障ステータス
+        type: UINT16
+        value: [0, 0]
+      - address: 40019 # フルスケール
+        type: FLOAT32
+        value: 1.123
+      - address: 40023 # ステータス、濃度値
+        type: UINT16
+        value: [0, 16]
+      - address: 40027 # Date
+        type: UINT16
+        value: [0x260C, 0x0102, 0x0304]
+      - address: 40039 # 機器情報
+        type: UINT16
+        value: 1
+      - address: 40040
+        type: UINT16
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      - address: 40062 # 最終調整日時
+        type: "STRING"
+        value: "20261201020304"
+        length: 14
+      - address: 40069 # シリアル番号
+        type: "STRING"
+        value: "1234"
+        length: 20
+      - address: 40079 # ガス名
+        type: "STRING"
+        value: "CO14"
+        length: 10
+      - address: 40084 # TAG番号
+        type: "STRING"
+        value: "CO14"
+        length: 20
+      - address: 40094 # 装置名称
+        type: "STRING"
+        value: "CO14 SENSOR"
+        length: 20
+      - address: 40104 # 測定場所
+        type: "STRING"
+        value: "Garage"
+        length: 20
+      - address: 40114 # 顧客コード
+        type: "STRING"
+        value: "CLI 124"
+        length: 10
+      - address: 40119 # センサシリアル番号
+        type: "STRING"
+        value: "3456"
+        length: 20
+      - address: 40129 # センサ型式
+        type: "STRING"
+        value: "GD81"
+        length: 10
+      - address: 40134 # ユニット種別
+        type: "UINT16"
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,]
+      - address: 40135 # エラーフラグ
+        type: "UINT16"
+        value: [0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11]
+      - address: 40145 # MAC Addr
+        type: "UINT16"
+        value: [0, 0, 0]
+      - address: 40148 # IP Addr
+        type: "UINT16"
+        value: [0, 0]
+      - address: 40150 # Subnet mask
+        type: "UINT16"
+        value: [0, 0]
+  - registers: # Station 15
+      - address: 40013 # 警報点１
+        type: FLOAT32
+        value: 100.123
+      - address: 40015 # 警報点2
+        type: FLOAT32
+        value: 200.456
+      - address: 40017 # 警報ステータス、故障ステータス
+        type: UINT16
+        value: [0, 0]
+      - address: 40019 # フルスケール
+        type: FLOAT32
+        value: 1.123
+      - address: 40023 # ステータス、濃度値
+        type: UINT16
+        value: [0, 16]
+      - address: 40027 # Date
+        type: UINT16
+        value: [0x260C, 0x0102, 0x0304]
+      - address: 40039 # 機器情報
+        type: UINT16
+        value: 1
+      - address: 40040
+        type: UINT16
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      - address: 40062 # 最終調整日時
+        type: "STRING"
+        value: "20261201020304"
+        length: 14
+      - address: 40069 # シリアル番号
+        type: "STRING"
+        value: "1234"
+        length: 20
+      - address: 40079 # ガス名
+        type: "STRING"
+        value: "CO15"
+        length: 10
+      - address: 40084 # TAG番号
+        type: "STRING"
+        value: "CO15"
+        length: 20
+      - address: 40094 # 装置名称
+        type: "STRING"
+        value: "CO15 SENSOR"
+        length: 20
+      - address: 40104 # 測定場所
+        type: "STRING"
+        value: "Garage"
+        length: 20
+      - address: 40114 # 顧客コード
+        type: "STRING"
+        value: "CLI 124"
+        length: 10
+      - address: 40119 # センサシリアル番号
+        type: "STRING"
+        value: "3456"
+        length: 20
+      - address: 40129 # センサ型式
+        type: "STRING"
+        value: "GD81"
+        length: 10
+      - address: 40134 # ユニット種別
+        type: "UINT16"
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,]
+      - address: 40135 # エラーフラグ
+        type: "UINT16"
+        value: [0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11]
+      - address: 40145 # MAC Addr
+        type: "UINT16"
+        value: [0, 0, 0]
+      - address: 40148 # IP Addr
+        type: "UINT16"
+        value: [0, 0]
+      - address: 40150 # Subnet mask
+        type: "UINT16"
+        value: [0, 0]
+  - registers: # Station 16
+      - address: 40013 # 警報点１
+        type: FLOAT32
+        value: 100.123
+      - address: 40015 # 警報点2
+        type: FLOAT32
+        value: 200.456
+      - address: 40017 # 警報ステータス、故障ステータス
+        type: UINT16
+        value: [0, 0]
+      - address: 40019 # フルスケール
+        type: FLOAT32
+        value: 1.123
+      - address: 40023 # ステータス、濃度値
+        type: UINT16
+        value: [0, 16]
+      - address: 40027 # Date
+        type: UINT16
+        value: [0x260C, 0x0102, 0x0304]
+      - address: 40039 # 機器情報
+        type: UINT16
+        value: 1
+      - address: 40040
+        type: UINT16
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      - address: 40062 # 最終調整日時
+        type: "STRING"
+        value: "20261201020304"
+        length: 14
+      - address: 40069 # シリアル番号
+        type: "STRING"
+        value: "1234"
+        length: 20
+      - address: 40079 # ガス名
+        type: "STRING"
+        value: "CO16"
+        length: 10
+      - address: 40084 # TAG番号
+        type: "STRING"
+        value: "CO16"
+        length: 20
+      - address: 40094 # 装置名称
+        type: "STRING"
+        value: "CO16 SENSOR"
+        length: 20
+      - address: 40104 # 測定場所
+        type: "STRING"
+        value: "Garage"
+        length: 20
+      - address: 40114 # 顧客コード
+        type: "STRING"
+        value: "CLI 124"
+        length: 10
+      - address: 40119 # センサシリアル番号
+        type: "STRING"
+        value: "3456"
+        length: 20
+      - address: 40129 # センサ型式
+        type: "STRING"
+        value: "GD81"
+        length: 10
+      - address: 40134 # ユニット種別
+        type: "UINT16"
+        value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,]
+      - address: 40135 # エラーフラグ
+        type: "UINT16"
+        value: [0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11]
+      - address: 40145 # MAC Addr
+        type: "UINT16"
+        value: [0, 0, 0]
+      - address: 40148 # IP Addr
+        type: "UINT16"
+        value: [0, 0]
+      - address: 40150 # Subnet mask
+        type: "UINT16"
+        value: [0, 0]
