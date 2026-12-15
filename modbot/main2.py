@@ -9,9 +9,10 @@ from pydantic import BaseModel, ValidationError
 from pymodbus.pdu.exceptionresponse import ExceptionResponse
 from pymodbus.server import ModbusTcpServer
 from pymodbus.simulator import SimAction
+from PySide6.QtGui import QCloseEvent
 from PySide6.QtWidgets import (QApplication, QCheckBox, QFrame, QLabel,
                                QLineEdit, QMainWindow)
-from qasync import QEventLoop, asyncSlot
+from qasync import QEventLoop, asyncClose, asyncSlot
 
 from modbot.moddev import create_modbus_dev
 from modbot.ui_main import Ui_MainWindow
@@ -43,17 +44,23 @@ class Application:
         self.config: Config = config
         self.servers: list[ModbusTcpServer | None] = [None] * (MAX_DEVICE + 1)
 
-    async def start(self, id: int, action: SimAction):
+    async def start(self, id: int, action: SimAction) -> bool:
         print(f"Starting Modbus server {id}...")
 
-        server = create_modbus_dev(
-            f"{self.config.ip_base}.{id}",
-            self.config.port,
-            self.config.devs[id - 1].registers,
-            action,
-        )
-        self.servers[id] = server
-        await server.serve_forever(background=True)
+        try:
+            server = create_modbus_dev(
+                f"{self.config.ip_base}.{id}",
+                self.config.port,
+                self.config.devs[id - 1].registers,
+                action,
+            )
+            self.servers[id] = server
+            await server.serve_forever(background=True)
+
+            return True
+        except:
+            self.servers[id] = None
+            return False
 
     async def stop(self, id: int):
         print(f"Stopping Modbus server {id}...")
@@ -62,6 +69,14 @@ class Application:
             await self.servers[id].shutdown()
 
             self.servers[id] = None
+
+    async def stop_all(self):
+        for x in self.servers:
+            if x is not None:
+                try:
+                    await x.shutdown()
+                except:
+                    pass
 
 
 class MainWindow(QMainWindow):
@@ -79,12 +94,13 @@ class MainWindow(QMainWindow):
     dev_status_reg: list[int] = [0] * (MAX_DEVICE + 1)
     dev_conc_value: list[int] = [0] * (MAX_DEVICE + 1)
 
-    def __init__(self, app_logic: Application):
+    def __init__(self, app_logic: Application, exit_event: asyncio.Event):
         super().__init__()
 
-        self.app_logic = app_logic
+        self.app_logic: Application = app_logic
+        self.exit_event: asyncio.Event = exit_event
 
-        self.ui = Ui_MainWindow()
+        self.ui: Ui_MainWindow = Ui_MainWindow()
         self.ui.setupUi(self)
 
         for x in range(1, MAX_DEVICE + 1):
@@ -109,8 +125,8 @@ class MainWindow(QMainWindow):
             )
 
     @asyncSlot()
-    async def start_server(self, dev_id: int, action: SimAction):
-        await self.app_logic.start(dev_id, action)
+    async def start_server(self, dev_id: int, action: SimAction) -> bool:
+        return await self.app_logic.start(dev_id, action)
 
     @asyncSlot()
     async def stop_server(self, dev_id: int):
@@ -153,8 +169,10 @@ class MainWindow(QMainWindow):
         print(f"Enabled: {dev_id}, {checked}")
 
         if checked:
-            self.dev_status[dev_id] = self.STATUS_RUNNING
-            await self.start_server(dev_id, partial(self.device_action, dev_id))
+            if await self.start_server(dev_id, partial(self.device_action, dev_id)):
+                self.dev_status[dev_id] = self.STATUS_RUNNING
+            else:
+                self.show_info(f"Failed to start server for station {dev_id}")
         else:
             self.dev_status[dev_id] = self.STATUS_STOPPED
             await self.stop_server(dev_id)
@@ -178,12 +196,27 @@ class MainWindow(QMainWindow):
         print(f"Text changed: {dev_id} {text}")
         self.dev_conc_value[dev_id] = int(text)
 
+    @asyncClose
+    async def closeEvent(self, event: QCloseEvent):
+        print("Application is closing")
+
+        await self.app_logic.stop_all()
+
+        event.accept()
+
+        self.exit_event.set()
+
+    def show_info(self, text: str) -> None:
+        self.statusBar().showMessage(text)
+
 
 async def main(cfg: Config):
-    window = MainWindow(Application(cfg))
+    exit_event = asyncio.Event()
+
+    window = MainWindow(Application(cfg), exit_event)
     window.show()
 
-    _ = await asyncio.Event().wait()
+    await exit_event.wait()
 
 
 if __name__ == "__main__":
@@ -196,8 +229,8 @@ if __name__ == "__main__":
 
     app = QApplication(sys.argv)
 
-    loop = QEventLoop(app)  # pyright: ignore[reportAny]
-    asyncio.set_event_loop(loop)  # pyright: ignore[reportAny]
+    loop = QEventLoop(app)
+    asyncio.set_event_loop(loop)
 
     with loop:
-        loop.run_until_complete(main(config))  # pyright: ignore[reportAny]
+        loop.run_until_complete(main(config))
