@@ -1,0 +1,4972 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1670</width>
+    <height>737</height>
+   </rect>
+  </property>
+  <property name="font">
+   <font>
+    <bold>false</bold>
+    <underline>false</underline>
+   </font>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QFrame" name="sta_frame_1">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>10</y>
+      <width>401</width>
+      <height>161</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Meiryo UI</family>
+      <pointsize>9</pointsize>
+      <bold>false</bold>
+      <underline>false</underline>
+     </font>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Shape::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Shadow::Raised</enum>
+    </property>
+    <property name="lineWidth">
+     <number>1</number>
+    </property>
+    <widget class="QLineEdit" name="sta_conc_1">
+     <property name="geometry">
+      <rect>
+       <x>60</x>
+       <y>130</y>
+       <width>71</width>
+       <height>21</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit0_1">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit1_1">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>倍率</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="sta_title_1">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>10</y>
+       <width>101</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Meiryo UI</family>
+       <pointsize>12</pointsize>
+       <underline>false</underline>
+       <kerning>true</kerning>
+       <fontweight>ExtraBold</fontweight>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>Station 1</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_enable_1">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Enable</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit2_1">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit3_1">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>単位</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit4_1">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量注意</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit5_1">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit6_1">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>通信故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit7_1">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>センサ故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit8_1">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>1st 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit9_1">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>2nd 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit10_1">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>煙警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit11_1">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>80</y>
+       <width>121</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>フルスケールオーバ</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit12_1">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>イニシャル</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit13_1">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>INHIBIT</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit14_1">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>警報テスト</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit15_1">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>100</y>
+       <width>111</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>メンテナンスモード</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_1">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>130</y>
+       <width>51</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>濃度値</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_multi_1">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Multi</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="sta_frame_2">
+    <property name="geometry">
+     <rect>
+      <x>420</x>
+      <y>10</y>
+      <width>401</width>
+      <height>161</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Meiryo UI</family>
+      <pointsize>9</pointsize>
+      <bold>false</bold>
+      <underline>false</underline>
+     </font>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Shape::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Shadow::Raised</enum>
+    </property>
+    <property name="lineWidth">
+     <number>1</number>
+    </property>
+    <widget class="QLineEdit" name="sta_conc_2">
+     <property name="geometry">
+      <rect>
+       <x>60</x>
+       <y>130</y>
+       <width>71</width>
+       <height>21</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit0_2">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit1_2">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>倍率</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="sta_title_2">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>10</y>
+       <width>101</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Meiryo UI</family>
+       <pointsize>12</pointsize>
+       <underline>false</underline>
+       <kerning>true</kerning>
+       <fontweight>ExtraBold</fontweight>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>Station 2</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_enable_2">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Enable</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit2_2">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit3_2">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>単位</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit4_2">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量注意</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit5_2">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit6_2">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>通信故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit7_2">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>センサ故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit8_2">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>1st 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit9_2">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>2nd 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit10_2">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>煙警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit11_2">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>80</y>
+       <width>121</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>フルスケールオーバ</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit12_2">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>イニシャル</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit13_2">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>INHIBIT</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit14_2">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>警報テスト</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit15_2">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>100</y>
+       <width>111</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>メンテナンスモード</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_2">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>130</y>
+       <width>51</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>濃度値</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_multi_2">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Multi</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="sta_frame_3">
+    <property name="geometry">
+     <rect>
+      <x>830</x>
+      <y>10</y>
+      <width>401</width>
+      <height>161</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Meiryo UI</family>
+      <pointsize>9</pointsize>
+      <bold>false</bold>
+      <underline>false</underline>
+     </font>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Shape::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Shadow::Raised</enum>
+    </property>
+    <property name="lineWidth">
+     <number>1</number>
+    </property>
+    <widget class="QLineEdit" name="sta_conc_3">
+     <property name="geometry">
+      <rect>
+       <x>60</x>
+       <y>130</y>
+       <width>71</width>
+       <height>21</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit0_3">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit1_3">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>倍率</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="sta_title_3">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>10</y>
+       <width>101</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Meiryo UI</family>
+       <pointsize>12</pointsize>
+       <underline>false</underline>
+       <kerning>true</kerning>
+       <fontweight>ExtraBold</fontweight>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>Station 3</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_enable_3">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Enable</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit2_3">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit3_3">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>単位</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit4_3">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量注意</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit5_3">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit6_3">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>通信故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit7_3">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>センサ故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit8_3">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>1st 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit9_3">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>2nd 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit10_3">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>煙警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit11_3">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>80</y>
+       <width>121</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>フルスケールオーバ</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit12_3">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>イニシャル</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit13_3">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>INHIBIT</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit14_3">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>警報テスト</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit15_3">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>100</y>
+       <width>111</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>メンテナンスモード</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_3">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>130</y>
+       <width>51</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>濃度値</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_multi_3">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Multi</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="sta_frame_4">
+    <property name="geometry">
+     <rect>
+      <x>1240</x>
+      <y>10</y>
+      <width>401</width>
+      <height>161</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Meiryo UI</family>
+      <pointsize>9</pointsize>
+      <bold>false</bold>
+      <underline>false</underline>
+     </font>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Shape::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Shadow::Raised</enum>
+    </property>
+    <property name="lineWidth">
+     <number>1</number>
+    </property>
+    <widget class="QLineEdit" name="sta_conc_4">
+     <property name="geometry">
+      <rect>
+       <x>60</x>
+       <y>130</y>
+       <width>71</width>
+       <height>21</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit0_4">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit1_4">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>倍率</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="sta_title_4">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>10</y>
+       <width>101</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Meiryo UI</family>
+       <pointsize>12</pointsize>
+       <underline>false</underline>
+       <kerning>true</kerning>
+       <fontweight>ExtraBold</fontweight>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>Station 4</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_enable_4">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Enable</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit2_4">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit3_4">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>単位</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit4_4">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量注意</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit5_4">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit6_4">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>通信故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit7_4">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>センサ故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit8_4">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>1st 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit9_4">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>2nd 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit10_4">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>煙警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit11_4">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>80</y>
+       <width>121</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>フルスケールオーバ</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit12_4">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>イニシャル</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit13_4">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>INHIBIT</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit14_4">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>警報テスト</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit15_4">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>100</y>
+       <width>111</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>メンテナンスモード</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_4">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>130</y>
+       <width>51</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>濃度値</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_multi_4">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Multi</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="sta_frame_5">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>190</y>
+      <width>401</width>
+      <height>161</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Meiryo UI</family>
+      <pointsize>9</pointsize>
+      <bold>false</bold>
+      <underline>false</underline>
+     </font>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Shape::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Shadow::Raised</enum>
+    </property>
+    <property name="lineWidth">
+     <number>1</number>
+    </property>
+    <widget class="QLineEdit" name="sta_conc_5">
+     <property name="geometry">
+      <rect>
+       <x>60</x>
+       <y>130</y>
+       <width>71</width>
+       <height>21</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit0_5">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit1_5">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>倍率</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="sta_title_5">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>10</y>
+       <width>81</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Meiryo UI</family>
+       <pointsize>12</pointsize>
+       <underline>false</underline>
+       <kerning>true</kerning>
+       <fontweight>ExtraBold</fontweight>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>Station 5</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_enable_5">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Enable</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit2_5">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit3_5">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>単位</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit4_5">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量注意</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit5_5">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit6_5">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>通信故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit7_5">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>センサ故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit8_5">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>1st 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit9_5">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>2nd 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit10_5">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>煙警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit11_5">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>80</y>
+       <width>121</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>フルスケールオーバ</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit12_5">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>イニシャル</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit13_5">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>INHIBIT</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit14_5">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>警報テスト</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit15_5">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>100</y>
+       <width>111</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>メンテナンスモード</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_5">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>130</y>
+       <width>51</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>濃度値</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_multi_5">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Multi</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="sta_frame_6">
+    <property name="geometry">
+     <rect>
+      <x>420</x>
+      <y>190</y>
+      <width>401</width>
+      <height>161</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Meiryo UI</family>
+      <pointsize>9</pointsize>
+      <bold>false</bold>
+      <underline>false</underline>
+     </font>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Shape::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Shadow::Raised</enum>
+    </property>
+    <property name="lineWidth">
+     <number>1</number>
+    </property>
+    <widget class="QLineEdit" name="sta_conc_6">
+     <property name="geometry">
+      <rect>
+       <x>60</x>
+       <y>130</y>
+       <width>71</width>
+       <height>21</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit0_6">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit1_6">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>倍率</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="sta_title_6">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>10</y>
+       <width>101</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Meiryo UI</family>
+       <pointsize>12</pointsize>
+       <underline>false</underline>
+       <kerning>true</kerning>
+       <fontweight>ExtraBold</fontweight>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>Station 6</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_enable_6">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Enable</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit2_6">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit3_6">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>単位</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit4_6">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量注意</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit5_6">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit6_6">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>通信故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit7_6">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>センサ故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit8_6">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>1st 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit9_6">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>2nd 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit10_6">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>煙警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit11_6">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>80</y>
+       <width>121</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>フルスケールオーバ</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit12_6">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>イニシャル</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit13_6">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>INHIBIT</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit14_6">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>警報テスト</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit15_6">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>100</y>
+       <width>111</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>メンテナンスモード</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_6">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>130</y>
+       <width>51</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>濃度値</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_multi_6">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Multi</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="sta_frame_7">
+    <property name="geometry">
+     <rect>
+      <x>830</x>
+      <y>190</y>
+      <width>401</width>
+      <height>161</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Meiryo UI</family>
+      <pointsize>9</pointsize>
+      <bold>false</bold>
+      <underline>false</underline>
+     </font>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Shape::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Shadow::Raised</enum>
+    </property>
+    <property name="lineWidth">
+     <number>1</number>
+    </property>
+    <widget class="QLineEdit" name="sta_conc_7">
+     <property name="geometry">
+      <rect>
+       <x>60</x>
+       <y>130</y>
+       <width>71</width>
+       <height>21</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit0_7">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit1_7">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>倍率</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="sta_title_7">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>10</y>
+       <width>101</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Meiryo UI</family>
+       <pointsize>12</pointsize>
+       <underline>false</underline>
+       <kerning>true</kerning>
+       <fontweight>ExtraBold</fontweight>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>Station 7</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_enable_7">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Enable</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit2_7">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit3_7">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>単位</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit4_7">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量注意</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit5_7">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit6_7">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>通信故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit7_7">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>センサ故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit8_7">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>1st 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit9_7">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>2nd 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit10_7">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>煙警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit11_7">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>80</y>
+       <width>121</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>フルスケールオーバ</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit12_7">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>イニシャル</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit13_7">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>INHIBIT</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit14_7">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>警報テスト</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit15_7">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>100</y>
+       <width>111</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>メンテナンスモード</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_7">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>130</y>
+       <width>51</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>濃度値</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_multi_7">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Multi</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="sta_frame_8">
+    <property name="geometry">
+     <rect>
+      <x>1240</x>
+      <y>190</y>
+      <width>401</width>
+      <height>161</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Meiryo UI</family>
+      <pointsize>9</pointsize>
+      <bold>false</bold>
+      <underline>false</underline>
+     </font>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Shape::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Shadow::Raised</enum>
+    </property>
+    <property name="lineWidth">
+     <number>1</number>
+    </property>
+    <widget class="QLineEdit" name="sta_conc_8">
+     <property name="geometry">
+      <rect>
+       <x>60</x>
+       <y>130</y>
+       <width>71</width>
+       <height>21</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit0_8">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit1_8">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>倍率</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="sta_title_8">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>10</y>
+       <width>101</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Meiryo UI</family>
+       <pointsize>12</pointsize>
+       <underline>false</underline>
+       <kerning>true</kerning>
+       <fontweight>ExtraBold</fontweight>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>Station 8</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_enable_8">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Enable</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit2_8">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit3_8">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>単位</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit4_8">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量注意</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit5_8">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit6_8">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>通信故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit7_8">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>センサ故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit8_8">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>1st 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit9_8">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>2nd 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit10_8">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>煙警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit11_8">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>80</y>
+       <width>121</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>フルスケールオーバ</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit12_8">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>イニシャル</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit13_8">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>INHIBIT</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit14_8">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>警報テスト</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit15_8">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>100</y>
+       <width>111</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>メンテナンスモード</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_8">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>130</y>
+       <width>51</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>濃度値</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_multi_8">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Multi</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="sta_frame_9">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>370</y>
+      <width>401</width>
+      <height>161</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Meiryo UI</family>
+      <pointsize>9</pointsize>
+      <bold>false</bold>
+      <underline>false</underline>
+     </font>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Shape::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Shadow::Raised</enum>
+    </property>
+    <property name="lineWidth">
+     <number>1</number>
+    </property>
+    <widget class="QLineEdit" name="sta_conc_9">
+     <property name="geometry">
+      <rect>
+       <x>60</x>
+       <y>130</y>
+       <width>71</width>
+       <height>21</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit0_9">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit1_9">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>倍率</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="sta_title_9">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>10</y>
+       <width>81</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Meiryo UI</family>
+       <pointsize>12</pointsize>
+       <underline>false</underline>
+       <kerning>true</kerning>
+       <fontweight>ExtraBold</fontweight>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>Station 9</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_enable_9">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Enable</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit2_9">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit3_9">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>単位</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit4_9">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量注意</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit5_9">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit6_9">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>通信故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit7_9">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>センサ故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit8_9">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>1st 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit9_9">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>2nd 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit10_9">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>煙警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit11_9">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>80</y>
+       <width>121</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>フルスケールオーバ</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit12_9">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>イニシャル</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit13_9">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>INHIBIT</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit14_9">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>警報テスト</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit15_9">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>100</y>
+       <width>111</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>メンテナンスモード</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_9">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>130</y>
+       <width>51</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>濃度値</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_multi_9">
+     <property name="geometry">
+      <rect>
+       <x>170</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Multi</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="sta_frame_10">
+    <property name="geometry">
+     <rect>
+      <x>420</x>
+      <y>370</y>
+      <width>401</width>
+      <height>161</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Meiryo UI</family>
+      <pointsize>9</pointsize>
+      <bold>false</bold>
+      <underline>false</underline>
+     </font>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Shape::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Shadow::Raised</enum>
+    </property>
+    <property name="lineWidth">
+     <number>1</number>
+    </property>
+    <widget class="QLineEdit" name="sta_conc_10">
+     <property name="geometry">
+      <rect>
+       <x>60</x>
+       <y>130</y>
+       <width>71</width>
+       <height>21</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit0_10">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit1_10">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>倍率</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="sta_title_10">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>10</y>
+       <width>101</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Meiryo UI</family>
+       <pointsize>12</pointsize>
+       <underline>false</underline>
+       <kerning>true</kerning>
+       <fontweight>ExtraBold</fontweight>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>Station 10</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_enable_10">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Enable</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit2_10">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit3_10">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>単位</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit4_10">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量注意</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit5_10">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit6_10">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>通信故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit7_10">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>センサ故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit8_10">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>1st 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit9_10">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>2nd 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit10_10">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>煙警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit11_10">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>80</y>
+       <width>121</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>フルスケールオーバ</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit12_10">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>イニシャル</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit13_10">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>INHIBIT</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit14_10">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>警報テスト</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit15_10">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>100</y>
+       <width>111</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>メンテナンスモード</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_10">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>130</y>
+       <width>51</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>濃度値</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_multi_10">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Multi</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="sta_frame_11">
+    <property name="geometry">
+     <rect>
+      <x>830</x>
+      <y>370</y>
+      <width>401</width>
+      <height>161</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Meiryo UI</family>
+      <pointsize>9</pointsize>
+      <bold>false</bold>
+      <underline>false</underline>
+     </font>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Shape::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Shadow::Raised</enum>
+    </property>
+    <property name="lineWidth">
+     <number>1</number>
+    </property>
+    <widget class="QLineEdit" name="sta_conc_11">
+     <property name="geometry">
+      <rect>
+       <x>60</x>
+       <y>130</y>
+       <width>71</width>
+       <height>21</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit0_11">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit1_11">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>倍率</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="sta_title_11">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>10</y>
+       <width>101</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Meiryo UI</family>
+       <pointsize>12</pointsize>
+       <underline>false</underline>
+       <kerning>true</kerning>
+       <fontweight>ExtraBold</fontweight>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>Station 11</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_enable_11">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Enable</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit2_11">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit3_11">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>単位</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit4_11">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量注意</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit5_11">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit6_11">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>通信故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit7_11">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>センサ故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit8_11">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>1st 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit9_11">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>2nd 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit10_11">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>煙警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit11_11">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>80</y>
+       <width>121</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>フルスケールオーバ</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit12_11">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>イニシャル</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit13_11">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>INHIBIT</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit14_11">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>警報テスト</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit15_11">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>100</y>
+       <width>111</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>メンテナンスモード</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_11">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>130</y>
+       <width>51</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>濃度値</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_multi_11">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Multi</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="sta_frame_12">
+    <property name="geometry">
+     <rect>
+      <x>1240</x>
+      <y>370</y>
+      <width>401</width>
+      <height>161</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Meiryo UI</family>
+      <pointsize>9</pointsize>
+      <bold>false</bold>
+      <underline>false</underline>
+     </font>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Shape::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Shadow::Raised</enum>
+    </property>
+    <property name="lineWidth">
+     <number>1</number>
+    </property>
+    <widget class="QLineEdit" name="sta_conc_12">
+     <property name="geometry">
+      <rect>
+       <x>60</x>
+       <y>130</y>
+       <width>71</width>
+       <height>21</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit0_12">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit1_12">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>倍率</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="sta_title_12">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>10</y>
+       <width>101</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Meiryo UI</family>
+       <pointsize>12</pointsize>
+       <underline>false</underline>
+       <kerning>true</kerning>
+       <fontweight>ExtraBold</fontweight>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>Station 12</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_enable_12">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Enable</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit2_12">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit3_12">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>単位</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit4_12">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量注意</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit5_12">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit6_12">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>通信故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit7_12">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>センサ故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit8_12">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>1st 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit9_12">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>2nd 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit10_12">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>煙警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit11_12">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>80</y>
+       <width>121</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>フルスケールオーバ</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit12_12">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>イニシャル</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit13_12">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>INHIBIT</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit14_12">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>警報テスト</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit15_12">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>100</y>
+       <width>111</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>メンテナンスモード</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_12">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>130</y>
+       <width>51</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>濃度値</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_multi_12">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Multi</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="sta_frame_13">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>550</y>
+      <width>401</width>
+      <height>161</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Meiryo UI</family>
+      <pointsize>9</pointsize>
+      <bold>false</bold>
+      <underline>false</underline>
+     </font>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Shape::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Shadow::Raised</enum>
+    </property>
+    <property name="lineWidth">
+     <number>1</number>
+    </property>
+    <widget class="QLineEdit" name="sta_conc_13">
+     <property name="geometry">
+      <rect>
+       <x>60</x>
+       <y>130</y>
+       <width>71</width>
+       <height>21</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit0_13">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit1_13">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>倍率</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="sta_title_13">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>10</y>
+       <width>101</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Meiryo UI</family>
+       <pointsize>12</pointsize>
+       <underline>false</underline>
+       <kerning>true</kerning>
+       <fontweight>ExtraBold</fontweight>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>Station 13</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_enable_13">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Enable</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit2_13">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit3_13">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>単位</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit4_13">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量注意</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit5_13">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit6_13">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>通信故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit7_13">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>センサ故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit8_13">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>1st 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit9_13">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>2nd 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit10_13">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>煙警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit11_13">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>80</y>
+       <width>121</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>フルスケールオーバ</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit12_13">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>イニシャル</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit13_13">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>INHIBIT</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit14_13">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>警報テスト</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit15_13">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>100</y>
+       <width>111</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>メンテナンスモード</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_13">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>130</y>
+       <width>51</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>濃度値</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_multi_13">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Multi</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="sta_frame_14">
+    <property name="geometry">
+     <rect>
+      <x>420</x>
+      <y>550</y>
+      <width>401</width>
+      <height>161</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Meiryo UI</family>
+      <pointsize>9</pointsize>
+      <bold>false</bold>
+      <underline>false</underline>
+     </font>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Shape::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Shadow::Raised</enum>
+    </property>
+    <property name="lineWidth">
+     <number>1</number>
+    </property>
+    <widget class="QLineEdit" name="sta_conc_14">
+     <property name="geometry">
+      <rect>
+       <x>60</x>
+       <y>130</y>
+       <width>71</width>
+       <height>21</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit0_14">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit1_14">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>倍率</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="sta_title_14">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>10</y>
+       <width>101</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Meiryo UI</family>
+       <pointsize>12</pointsize>
+       <underline>false</underline>
+       <kerning>true</kerning>
+       <fontweight>ExtraBold</fontweight>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>Station 14</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_enable_14">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Enable</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit2_14">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit3_14">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>単位</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit4_14">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量注意</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit5_14">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit6_14">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>通信故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit7_14">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>センサ故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit8_14">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>1st 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit9_14">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>2nd 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit10_14">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>煙警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit11_14">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>80</y>
+       <width>121</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>フルスケールオーバ</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit12_14">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>イニシャル</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit13_14">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>INHIBIT</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit14_14">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>警報テスト</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit15_14">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>100</y>
+       <width>111</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>メンテナンスモード</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_14">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>130</y>
+       <width>51</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>濃度値</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_multi_14">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Multi</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="sta_frame_15">
+    <property name="geometry">
+     <rect>
+      <x>830</x>
+      <y>550</y>
+      <width>401</width>
+      <height>161</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Meiryo UI</family>
+      <pointsize>9</pointsize>
+      <bold>false</bold>
+      <underline>false</underline>
+     </font>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Shape::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Shadow::Raised</enum>
+    </property>
+    <property name="lineWidth">
+     <number>1</number>
+    </property>
+    <widget class="QLineEdit" name="sta_conc_15">
+     <property name="geometry">
+      <rect>
+       <x>60</x>
+       <y>130</y>
+       <width>71</width>
+       <height>21</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit0_15">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit1_15">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>倍率</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="sta_title_15">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>10</y>
+       <width>101</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Meiryo UI</family>
+       <pointsize>12</pointsize>
+       <underline>false</underline>
+       <kerning>true</kerning>
+       <fontweight>ExtraBold</fontweight>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>Station 15</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_enable_15">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Enable</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit2_15">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit3_15">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>単位</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit4_15">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量注意</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit5_15">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit6_15">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>通信故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit7_15">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>センサ故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit8_15">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>1st 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit9_15">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>2nd 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit10_15">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>煙警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit11_15">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>80</y>
+       <width>121</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>フルスケールオーバ</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit12_15">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>イニシャル</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit13_15">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>INHIBIT</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit14_15">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>警報テスト</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit15_15">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>100</y>
+       <width>111</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>メンテナンスモード</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_15">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>130</y>
+       <width>51</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>濃度値</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_multi_15">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Multi</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QFrame" name="sta_frame_16">
+    <property name="geometry">
+     <rect>
+      <x>1240</x>
+      <y>550</y>
+      <width>401</width>
+      <height>161</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Meiryo UI</family>
+      <pointsize>9</pointsize>
+      <bold>false</bold>
+      <underline>false</underline>
+     </font>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Shape::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Shadow::Raised</enum>
+    </property>
+    <property name="lineWidth">
+     <number>1</number>
+    </property>
+    <widget class="QLineEdit" name="sta_conc_16">
+     <property name="geometry">
+      <rect>
+       <x>60</x>
+       <y>130</y>
+       <width>71</width>
+       <height>21</height>
+      </rect>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit0_16">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit1_16">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>倍率</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="sta_title_16">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>10</y>
+       <width>101</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Meiryo UI</family>
+       <pointsize>12</pointsize>
+       <underline>false</underline>
+       <kerning>true</kerning>
+       <fontweight>ExtraBold</fontweight>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <property name="text">
+      <string>Station 16</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_enable_16">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Enable</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit2_16">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>40</y>
+       <width>21</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit3_16">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>40</y>
+       <width>51</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>単位</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit4_16">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量注意</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit5_16">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>流量故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit6_16">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>通信故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit7_16">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>60</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>センサ故障</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit8_16">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>1st 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit9_16">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>2nd 警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit10_16">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>80</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>煙警報</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit11_16">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>80</y>
+       <width>121</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>フルスケールオーバ</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit12_16">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>イニシャル</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit13_16">
+     <property name="geometry">
+      <rect>
+       <x>100</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>INHIBIT</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit14_16">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>100</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>警報テスト</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_bit15_16">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>100</y>
+       <width>111</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>メンテナンスモード</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_16">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>130</y>
+       <width>51</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>濃度値</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="sta_multi_16">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>10</y>
+       <width>87</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Multi</string>
+     </property>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

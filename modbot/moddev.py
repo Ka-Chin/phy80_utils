@@ -2,7 +2,7 @@ import asyncio
 import typing as t
 
 from pymodbus.server import ModbusTcpServer
-from pymodbus.simulator import DataType, SimData, SimDevice
+from pymodbus.simulator import DataType, SimAction, SimData, SimDevice
 
 TYPE_MAP = {
     "INT16": DataType.INT16,
@@ -17,6 +17,8 @@ DATA_ITEM = dict[str, int | str | list[int] | list[float]]
 
 
 def build_simdata(item: DATA_ITEM):
+    # print(f"item: =={item}==")
+    # print(f"dtype: {item["type"]}, {type(item["type"])}")
     dtype: str = t.cast(str, item["type"])
     address: int = t.cast(int, item["address"]) - 40001
     value = item["value"]
@@ -57,11 +59,13 @@ def trace_pdu(is_recv: bool, pdu: t.Any) -> t.Any:  # pyright: ignore[reportAny]
 
 
 def create_modbus_dev(
-    address: str, port: int, data: list[DATA_ITEM]
+    address: str, port: int, data: list[DATA_ITEM], action: SimAction
 ) -> ModbusTcpServer:
+    print(f"start server {address}:{port}")
     device = SimDevice(
         id=1,
         simdata=[build_simdata(x) for x in data],
+        action=action,
     )
 
     return ModbusTcpServer(
